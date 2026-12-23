@@ -1,0 +1,78 @@
+
+/* Colours */
+h1 {
+    color: white;
+}
+
+/* Backgrounds */
+body {
+    background-color: black;
+    color: white;
+}
+
+/* Fonts */
+body {
+    font-family: Arial;
+    font-size: 16px;
+}
+
+/* Text Decoration */
+h1 {
+    text-decoration: none;
+}
+
+/* Borders */
+input, button {
+    border: 1px solid gray;
+}
+
+/* Margin */
+.form-box {
+    margin: 20px;
+}
+
+/* Padding */
+input, button {
+    padding: 10px;
+}
+
+/* Flexbox Layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Grid Layout (Alternative to Flexbox) */
+/*
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+*/
+
+/* Input Design */
+input {
+    width: 300px;
+    background-color: #333;
+    color: white;
+}
+
+/* Button Design */
+button {
+    width: 300px;
+    background-color: purple;
+    color: white;
+}
+
+/* Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid gray;
+    text-align: left;
+}
