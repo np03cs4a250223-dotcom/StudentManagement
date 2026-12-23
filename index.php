@@ -3,22 +3,22 @@ require_once 'connect1.php';
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
-    $name = $_POST['name'];
-    $email = $_POST['email'];
-    $course = $_POST['course'];
+    $name = $_POST['movieID'];
+    $email = $_POST['title'];
+    $course = $_POST['rating'];
 
-    $sql = "INSERT INTO students (name, email, course)
-            VALUES (:name, :email, :course)";
+    $sql = "INSERT INTO exam_movie (movieID, title, rating)
+            VALUES (:movieID, :title, :rating)";
 
     $stmt = $conn->prepare($sql);
 
     $stmt->execute([
-        ':name' => $name,
-        ':email' => $email,
-        ':course' => $course
+        ':movieID' => $movieID,
+        ':title' => $title,
+        ':rating' => $rating
     ]);
 
-    echo "Student Added Successfully!";
+    echo "Movie Added Successfully!";
 }
 ?>
 
@@ -29,73 +29,39 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Student Registration</h1>
+    <h1>Movies</h1>
 
     <form method = "POST">
 
-        <label>Name:</label>
-        <input type = "Name" name = "name">
-
-        <br><br>a
-
-        <label>Email:</label>
-        <input type = "Email" name = "email">
-
-        <br><br>
-        
-        <label>Gender:</label>
-        <select name = "gender">
-            <option>Female</option>
-            <option>Male</option>
-        </select>
+        <label>Title:</label>
+        <input type = "text" name = "title">
 
         <br><br>
 
-        <label>Course:</label>
+        <label>Rating:</label>
         <select name = "course">
-            <option>Java</option>
-            <option>Maths</option>
-            <option>Python</option>
+            <option>RRR</option>
+            <option>Cinderella</option>
+            <option>Gangubai</option>
+            <option>Singham</option>
+            <option>MunaMadan</option>
         </select>
-
-        <br><br>
-
-        <lable>Phone number:</lable>
-        <input type = "tel" name = "phone">
 
         <br><br>
 
         <button type = "submit">Submit</button>
     </form>
 
-    <h2>Student Card</h2>
+    <h2>Movie Card</h2>
 
     <div class = "Card">
-        <h3>Monalisa</h3>
-        <p>Email:blahh</p>
-        <p>Course:blahh</p>
+        <h3>RRR</h3>
+        <p>Title:RRR</p>
+        <p>Rating:5</p>
         <button>view details</button>
     </div>
 
-    <h2>Student Table</h2>
-
-    <table>
-
-        <tr>
-            <td>1</td>
-            <td>Lisa</td>
-            <td>Lisa123@gmail.com</td>
-            <td>Python</td>
-        </tr>
-
-        <tr>
-            <td>2</td>
-            <td>Ram</td>
-            <td>Ram08@gmail.com</td>
-            <td>Java</td>
-        </tr>
-
-</body>
 </html>
+</body>
 
 
