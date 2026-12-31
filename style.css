@@ -1,76 +1,33 @@
-
-/* colors */
-h1 {
-    color: green;
-    position: center;
-    text-decoration: underline;
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
 }
 
-/* Backgrounds */
-body {
-    background-color: lightgray;
-    color: white;
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
 }
 
-.container {
-  display: grid;
-  grid-template-columns: 1fr 1fr; 
-  gap: 20px; 
+tr:nth-child(even) {
+  background-color: #dddddd;
 }
 
-/* Fonts */
-body {
-    font-family: Arial;
-    font-size: 16px;
+td, th {
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
 }
 
-/* Borders */
-input, button {
-    border: 1px solid gray;
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
 }
-
-/* Margin */
-.form-box {
-    margin: 20px;
-}
-
-/* Padding */
-input, button {
-    padding: 10px;
-}
-
-/* Flexbox Layout */
-.container {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-/* Grid Layout */
-.container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-}
-
-
-/* Input Design */
-input {
-    width: 300px;
-    background-color: #333;
-    color: white;
-}
-
-/* Button Design */
-button {
-    width: 300px;
-    background-color: purple;
-    color: white;
-}
-
-#div {
-  border-radius: 25px;
-  background-color: #73AD21;
-  padding: 20px;
-  width: 200px;
-  height: 150px;
+th, td {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 40px;
 }

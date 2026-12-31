@@ -1,5 +1,6 @@
 <?php
-require_once 'config1.php';
+
+require_once __DIR__ . '/config.php';
 
 $options = [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
@@ -13,6 +14,5 @@ try {
 } catch (PDOException $e) {
     die("Connection failed: " . $e->getMessage());
 }
+
 ?>
-
-
